@@ -1,0 +1,31 @@
+{
+  "logo": {
+    "type": "kitty",
+    "source": "~/Downloads/fern__sousou_no_frieren__render_png__by_xanccount_dgcxp05-pre.png",
+    "width": 40,
+  },
+
+  "display": {
+    "color": {
+      "keys": "38;2;234;187;231",
+      "values": "38;2;239;202;236",
+    },
+  },
+
+  "modules": [
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;234;187;231mHello! ❤❤❤ ☆*:.｡.o(≧▽≦)o.｡.:*☆ ❤❤❤\u001b[0m\n",
+    },
+
+    "os",
+    "uptime",
+    "kernel",
+    "shell",
+    "wm",
+    "de",
+    "cpu",
+    "memory",
+    "disk",
+  ],
+}
